@@ -8,6 +8,17 @@ This repository uses [Semantic Versioning](https://semver.org/) (`MAJOR.MINOR.PA
 - **MINOR**: New templates, non-breaking clarifying clauses, or additional placeholders and adoption guidance.
 - **PATCH**: Editorial, formatting, or documentation fixes that do not alter legal meaning.
 
+## [1.1.0] - 2026-12-12
+
+### Added
+
+- Added the **All Rights Reserved License (`ARR`)** as a second 4-file template suite under `templates/all-rights-reserved/`: `LICENSE`, `TERMS_OF_USE.md`, `CONTRIBUTOR_LICENSE_AGREEMENT.md`, and `CONTRIBUTING.md`.
+- Included strict zero-grant all-rights-reserved terms covering source code, compiled outputs/runtime artifacts, original-works scope clarification (excluding general ideas, public algorithms, open standards, and standalone third-party tools), preexisting-distribution revocation/change reservation, explicit AI/ML/RAG/scraping & `<TDM_LAW_REFERENCE>` TDM opt-out, and `<BRAND_MARKS>` trademark reservation.
+
+### Changed
+
+- Updated repository documentation (`README.md`, `LICENSE`) to present both template suites (`Personal Use License` under `templates/` and `All Rights Reserved License` under `templates/all-rights-reserved/`) under `https://github.com/HKhademian/licenses`.
+
 ## [1.0.1] - 2026-12-09
 
 ### Added

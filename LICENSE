@@ -1,11 +1,11 @@
-# Personal Use License — Template Distribution Terms
+# License Templates — Template Distribution Terms
 
 Copyright © 2026 Hossain Khademian.
 
-Permission is hereby granted, free of charge, to any person or organization to copy, fill in the placeholders in, and use the template documents in the [`templates/`](templates/) directory as the license, use terms, contributor license agreement, and contributing guide for their own projects, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person or organization to copy, fill in the placeholders in, and use the template documents in the [`templates/`](templates/) directory (including both the **Personal Use License** suite and the **All Rights Reserved License** suite) as the license, use/access terms, contributor license agreement, and contributing guide for their own projects, subject to the following conditions:
 
 1. **Placeholder completion**: Replace all angle-bracket placeholders (such as `<PROJECT_NAME>`, `<COPYRIGHT_HOLDER>`, and `<MAINTAINER>`) with accurate values for your project and review any jurisdiction-specific clauses before publishing.
-2. **Renamed derivatives**: If you modify the substantive legal terms of any template beyond filling in placeholders and jurisdiction-specific references, you must remove the "Personal Use License" name (or use a clearly distinct name) so your modified terms are not represented as the unmodified Personal Use License.
+2. **Renamed derivatives**: If you modify the substantive legal terms of any template beyond filling in placeholders and jurisdiction-specific references, you must remove the "Personal Use License" or "All Rights Reserved License" template name (or use a clearly distinct name) so your modified terms are not represented as the unmodified template.
 3. **No legal advice**: These templates are provided as-is for informational and drafting convenience only. They do not constitute legal advice, create an attorney-client relationship, or guarantee enforceability in any jurisdiction. Consult qualified legal counsel before relying on them.
 
 THE TEMPLATES AND DOCUMENTATION IN THIS REPOSITORY ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE TEMPLATES OR THEIR USE OR OTHER DEALINGS IN THIS REPOSITORY.

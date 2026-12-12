@@ -1,23 +1,27 @@
-# Personal Use License
+# Proprietary & Source-Available License Templates (`HKhademian/licenses`)
 
-A proprietary, source-available license and companion template suite for software and hosted products that are **free for individual personal use and internal small-business use**, while reserving **source-code reuse, modification, redistribution, client-facing consulting, third-party service provision, and automated data extraction**.
+This repository provides **two** proprietary license template suites (each with a 4-file companion kit: `LICENSE`, `TERMS_OF_USE.md`, `CONTRIBUTOR_LICENSE_AGREEMENT.md`, and `CONTRIBUTING.md`):
 
-> **Not Open-Source Software:** Making source code publicly visible under this license does not grant open-source rights.
-> **Scope Across History:** Unless explicitly excluded in writing by the Maintainer, the license covers the current version and all previous revisions, commits, releases, branches, tags, and archived copies of the project.
-> **Momentary Grant & Future Changes:** Any permission is strictly momentary and applies only while actively in effect; the Maintainer reserves the right to make future changes for any preexisting distributions, and no previous or future access outside the active period is covered.
+1. **Personal Use License (`templates/`)** — Proprietary, source-available license for software and hosted products that are **free for individual personal use and internal small-business use**, while reserving **source-code reuse, modification, redistribution, client-facing consulting, third-party service provision, and automated data extraction**.
+2. **All Rights Reserved License (`templates/all-rights-reserved/`)** — Strictly proprietary **All Rights Reserved (no license granted)** suite prohibiting all use, execution, copying, editing, sharing, redistribution (including compiled outputs/runtime artifacts), and AI/ML/LLM/RAG/scraping/TDM (with configurable `<TDM_LAW_REFERENCE>` opt-out and `<BRAND_MARKS>` trademark reservation), while clarifying that ownership applies strictly to original authored works and not general concepts, public algorithms, or third-party tools.
+
+> **Not Open-Source Software:** Making source code publicly visible under either suite does not grant open-source rights.
+> **Scope Across History:** Unless explicitly excluded in writing by the Maintainer, each license covers the current version and all previous revisions, commits, releases, branches, tags, snapshots, and archived copies of the project.
 > **Not Legal Advice:** These templates are provided for drafting convenience only and must be reviewed with qualified legal counsel for your product and jurisdiction before use.
 
 ---
 
-## What It Covers
+## Suite Comparison
 
-| Permission / Activity | Hosted / Official Product | Source Code & Project Materials |
+| Activity | Personal Use License (`templates/`) | All Rights Reserved (`templates/all-rights-reserved/`) |
 |---|---|---|
-| Individual personal use & learning | Permitted free of charge | View / download only; no reuse rights |
-| Freelancer, sole proprietor, or small-business internal use | Permitted free of charge | View / download only; no reuse rights |
-| Client work, paid consulting, resale, or service for others | Separate signed agreement required | Separate signed agreement required |
-| Copying, modifying, redistributing, or self-hosting for others | Not permitted without signed agreement | Separate signed agreement + prompt upstream source return & exclusive usage grant |
-| Automated scraping, dataset creation, TDM, or AI/ML training | Prohibited without written license (subject to mandatory statutory exceptions) | Prohibited without written license (subject to mandatory statutory exceptions) |
+| Individual personal use of hosted product | Permitted free of charge (momentary/revocable) | **Not permitted** without signed agreement |
+| Small-business internal use of hosted product | Permitted free of charge (momentary/revocable) | **Not permitted** without signed agreement |
+| Source code reuse, copy, edit, mirror, or share | **Prohibited** without signed agreement | **Prohibited** without signed agreement |
+| Redistributing source, binaries, or compiled outputs | **Prohibited** without signed agreement | **Prohibited** without signed agreement |
+| Commercial / client work / hosting for others | **Prohibited** without signed agreement | **Prohibited** without signed agreement |
+| AI/ML/LLM/RAG training, scraping, or TDM | **Prohibited** (TDM opt-out) | **Prohibited** (TDM opt-out) |
+| General ideas, public algorithms & 3rd-party deps | Excluded (3rd-party terms apply) | Explicitly excluded (original works only) |
 
 ---
 
@@ -25,23 +29,17 @@ A proprietary, source-available license and companion template suite for softwar
 
 | Path | Purpose |
 |---|---|
-| [`templates/LICENSE`](templates/LICENSE) | Core **Personal Use License** template defining personal/internal permissions, commercial restrictions, upstream-return conditions for authorized modifications, automated access/TDM restrictions, warranty disclaimer, liability limits, and statutory savings. |
-| [`templates/TERMS_OF_USE.md`](templates/TERMS_OF_USE.md) | Companion **Use, Access, and Accuracy Terms** for hosted products, covering non-advisory disclaimers, user responsibility, `tdm-reservation` signaling, and mandatory-law limits. |
-| [`templates/CONTRIBUTOR_LICENSE_AGREEMENT.md`](templates/CONTRIBUTOR_LICENSE_AGREEMENT.md) | Companion **Contributor License Agreement (CLA)** granting the Maintainer exclusive worldwide rights of use in accepted contributions while preserving non-waivable statutory authorship rights. |
-| [`templates/CONTRIBUTING.md`](templates/CONTRIBUTING.md) | Companion **Contributing Guide** requiring prior written Maintainer authorization and a signed CLA before submitting or merging changes. |
+| [`templates/`](templates/) | **Suite 1 — Personal Use License (`PUL`)**: `LICENSE`, `TERMS_OF_USE.md`, `CONTRIBUTOR_LICENSE_AGREEMENT.md`, `CONTRIBUTING.md`. |
+| [`templates/all-rights-reserved/`](templates/all-rights-reserved/) | **Suite 2 — All Rights Reserved License (`ARR`)**: `LICENSE`, `TERMS_OF_USE.md`, `CONTRIBUTOR_LICENSE_AGREEMENT.md`, `CONTRIBUTING.md`. |
 | [`LICENSE`](LICENSE) | Template distribution terms governing copying, placeholder completion, and renamed derivatives of this repository. |
-| [`CHANGELOG.md`](CHANGELOG.md) | Release history and Semantic Versioning policy (`MAJOR.MINOR.PATCH`) for the template suite. |
+| [`CHANGELOG.md`](CHANGELOG.md) | Release history and Semantic Versioning policy (`MAJOR.MINOR.PATCH`) for the template suites. |
 
 ---
 
 ## Quick Start (Adopting in a Project)
 
-1. **Copy the suite** from [`templates/`](templates/) into your repository root so relative links between `LICENSE`, `TERMS_OF_USE.md`, `CONTRIBUTOR_LICENSE_AGREEMENT.md`, and `CONTRIBUTING.md` resolve directly:
-   - `templates/LICENSE` -> `<your-repo>/LICENSE`
-   - `templates/TERMS_OF_USE.md` -> `<your-repo>/TERMS_OF_USE.md`
-   - `templates/CONTRIBUTOR_LICENSE_AGREEMENT.md` -> `<your-repo>/CONTRIBUTOR_LICENSE_AGREEMENT.md`
-   - `templates/CONTRIBUTING.md` -> `<your-repo>/CONTRIBUTING.md`
-2. **Replace all placeholders** listed below across every copied file.
+1. **Copy your chosen suite** (`templates/` for Personal Use License, or `templates/all-rights-reserved/` for All Rights Reserved) into your repository root so relative links between `LICENSE`, `TERMS_OF_USE.md`, `CONTRIBUTOR_LICENSE_AGREEMENT.md`, and `CONTRIBUTING.md` resolve directly.
+2. **Replace all placeholders** listed below across every copied file (`<BRAND_MARKS>` applies to `all-rights-reserved/LICENSE`).
 3. **Adapt jurisdiction-specific clauses** with legal counsel:
    - In `TERMS_OF_USE.md`, update the mandatory-law example under *No responsibility or liability* to match your governing law.
    - In `CONTRIBUTOR_LICENSE_AGREEMENT.md`, review *Copyright and authorship* (written for civil-law jurisdictions where copyright itself cannot be transferred and exclusive usage rights are granted instead; adapt if using a common-law copyright assignment).
@@ -61,6 +59,8 @@ A proprietary, source-available license and companion template suite for softwar
 | `<INTERNAL_USE_SCOPE>` | Allowed internal business activities for freelancers/small businesses | `planning, analysis, and operations` |
 | `<TOOL_PURPOSE_DESCRIPTION>` | Plain-language summary of what the tool is for (non-advisory disclaimer) | `general-purpose planning and informational tool` |
 | `<CONTACT_TARGET>` | Repository URL, contact page, or email for licensing inquiries | `the project repository` |
+| `<BRAND_MARKS>` | Project names, logos, and marks reserved under `all-rights-reserved/LICENSE` | `the names "Acme" and "Acme Planner"` |
+| `<TDM_LAW_REFERENCE>` | Applicable statutory text-and-data-mining opt-out law reference in `all-rights-reserved/` | `applicable statutory text and data mining opt-out laws` |
 | `<MANDATORY_LAW_REFERENCE>` | Optional reference to mandatory local statutory limits in `TERMS_OF_USE.md` | `applicable mandatory consumer and liability statutes` |
 | `<COPYRIGHT_LAW_CLAUSE>` | Applicable copyright-transferability / exclusive-usage-rights clause in the CLA | Statutory reference or common-law assignment clause |
 
